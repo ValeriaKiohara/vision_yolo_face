@@ -1,0 +1,20 @@
+# ROS 2
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+venv-yolo/
+
+# YOLO models
+*.pt
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
