@@ -28,6 +28,8 @@ O pacote foi desenvolvido com foco em **modularidade**, **baixo custo computacio
 - Permitir fácil integração com módulos de navegação e controle
 
 ---
+
+## 3. Arquitetura do Sistema
 Webcam
 ↓
 v4l2_camera
@@ -169,5 +171,5 @@ Valéria Kiohara
 Projeto acadêmico em Robótica e Visão Computacional
 Universidade Paulista (UNIP)
 
-## 3. Arquitetura do Sistema
+
 
